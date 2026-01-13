@@ -9,7 +9,7 @@
   "author": "Harish Verma",
   "license": "ISC",
   "dependencies": {
-    "aws-sdk": "2.584.0",
+    "aws-sdk": "2.1693.0",
     "request": "2.88.0",
     "request-promise": "4.2.5"
   }
